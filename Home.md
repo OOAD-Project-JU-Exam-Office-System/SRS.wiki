@@ -4,6 +4,7 @@
 As an exam committee chairman, I want to schedule exams.
 
 Confirmation:
+
     1. Email Confirmation: Send an email with exam details (date, time, duration) to the Exam Controller.
     2. Venue & Resources: Confirm exam location and provide technical requirements if applicable.
 
