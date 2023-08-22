@@ -29,10 +29,12 @@ Confirmation:
     1. Only institutional mail is required to create an account.
     2. Check if the account already exists while creating an account.
     3. More than one account can’t be created using the provided institutional mail by the university (The system will show an error message if such happens).  
+
   B)Login:
 
     1. The system will show an error message if the email or password is incorrect.
     2. After successful login, the user will be redirected to the homepage of the website.
+
   C)Delete Account:
 
     1. Accounts of graduate students will be deactivated.
