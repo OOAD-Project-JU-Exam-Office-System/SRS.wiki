@@ -76,7 +76,10 @@ Confirmation:
     2. Each exam should have a registration button that allows me to register for that specific exam.
     3. When I click on the registration button for an exam, the system should confirm my registration and provide a confirmation message.
     4. If the exam registration deadline has passed, the system should not allow me to register for that exam.
-    5. Once I am successfully registered for an exam, the system should send me a confirmation email containing the exam details.
+    5. If the exam registration fee is not paid, the system should not allow me to register for that
+exam
+    6. Once I am successfully registered for an exam, the system should send me a confirmation email containing the exam details.
+
 
 
 As an Exam Controller, I want to publish exam results after they have been evaluated, so that students can know their performance and progress.
@@ -91,5 +94,34 @@ Confirmation:
 
 
 
+As a student, I want to see my results on the website of the exam office.
 
+Confirmation:
+
+    1. A student will see the results in the website .
+    2. Results will be provided in the website by exam office.
+
+
+As a student, I want to collect the grade-sheet of my result.
+
+Confirmation:
+
+    1. Students will request for grade-sheet of the result on the website of the exam office .
+    2. Exam office will provide form to the students to fill up so that they can get their desired grade-sheet.
+    3. Students will fill up the given form and complete payment for the grade-sheet.
+    4. If payment and other things is completed then exam office will provide his/her desired grade-sheet of the result.
+    5. If payment is not done then exam office will not provide any grade-sheet of the result to the students.
+
+
+As a student, I want to claim my official graduation certificate upon successfully completing my degree requirements, So that I can have proof of my educational accomplishment.
+
+Confirmation:
+
+    1. The system should provide a dedicated section for claiming graduation certificates.
+    2. I should be able to log in using my student credentials to access the certificate claiming process.
+    3. The system should verify that I have met all the requirements for graduation before allowing me to proceed with the certificate claim.
+    4. I should be able to select the type of certificate I am claiming, such as a bachelor’s, master’s, or doctoral degree certificate.
+    5. The system should prompt me to confirm my mailing address or provide the necessary information for delivering the physical certificate or specify if I want to pick it up myself. 
+    6. Once I have confirmed the details, the system should generate and display a summary of my certificate claim for verification.
+    7. After confirming the details, the system should send me a confirmation email with the expected delivery date of my graduation certificate.
 
