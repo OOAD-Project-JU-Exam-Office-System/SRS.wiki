@@ -39,17 +39,6 @@ Confirmation:
     2. Accounts of expelled students will be deactivated.
 
 
-
-As an exam controller, I want to publish exam results.
-
-Confirmation:
-
-    1. Exam controller will prepare and finalize exam results using the system.
-    2. Exam controller will verify the result's accuracy and integrity.
-    3. Exam controller will determine the result publication date.
-    4. Exam controller will publish results online or through official channels using the system.
-
-
 As an exam controller, I want to manage exam materials.
 
 Confirmation: 
@@ -76,8 +65,7 @@ Confirmation:
     2. Each exam should have a registration button that allows me to register for that specific exam.
     3. When I click on the registration button for an exam, the system should confirm my registration and provide a confirmation message.
     4. If the exam registration deadline has passed, the system should not allow me to register for that exam.
-    5. If the exam registration fee is not paid, the system should not allow me to register for that
-exam
+    5. If the exam registration fee is not paid, the system should not allow me to register for that exam.
     6. Once I am successfully registered for an exam, the system should send me a confirmation email containing the exam details.
 
 
